@@ -1,3 +1,5 @@
+
+
 # TrojanA
 a tiny client for trojan on Mac
 
@@ -17,7 +19,7 @@ a tiny client for trojan on Mac
 
 与普通App一样，运行后状态栏会出现“🐴”图标，说明运行成功。
 
-初次运行后，需要进入“设置”，填写相关服务端配置。确定后，点“开启”即可。
+初次运行后，需要进入“设置”，填写相关服务端配置。确定后，点“✅启动”即可。
 
 ## 内部机制：
 
@@ -32,8 +34,3 @@ a tiny client for trojan on Mac
 ## 问题反馈：
 
 可以提在Issues中。
-
-
-
-
-
